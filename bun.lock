@@ -6,7 +6,7 @@
       "name": "marilami",
       "dependencies": {
         "@poporonnet/discord-pure": "0.5.0",
-        "cron-parser": "5.11.0",
+        "cron-parser": "5.12.0",
         "dayjs": "1.11.23",
       },
       "devDependencies": {
@@ -240,7 +240,7 @@
 
     "cookie": ["cookie@1.0.2", "", {}, "sha512-9Kr/j4O16ISv8zBBhJoi4bXOYNTkFLOqSL3UDB0njXxCXNezjeyVrJyGOWtgfs/q2km1gwBcfH8q1yEGoMYunA=="],
 
-    "cron-parser": ["cron-parser@5.11.0", "", { "dependencies": { "luxon": "^3.7.2" } }, "sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA=="],
+    "cron-parser": ["cron-parser@5.12.0", "", { "dependencies": { "luxon": "^3.7.2" } }, "sha512-yDoIDkBWB+pzzd556dl91UxHK+nTZN5HU7a6IONqIP9Ai3YiOuP/FshROunHxE1ty3T4lbFY4Twewr2wANi4xQ=="],
 
     "dayjs": ["dayjs@1.11.23", "", {}, "sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ=="],
 
