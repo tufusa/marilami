@@ -18,7 +18,7 @@
   "license": "MIT",
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
-    "@cloudflare/workers-types": "5.20261223.1",
+    "@cloudflare/workers-types": "5.20261225.1",
     "typescript": "7.1.2",
     "wrangler": "4.177.0"
   },
